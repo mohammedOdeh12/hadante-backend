@@ -34,5 +34,5 @@ export class User {
     role!: Role;
 
     @CreateDateColumn()
-    created_at! : Date;
+    created_at!: Date;
 }
