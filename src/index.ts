@@ -37,6 +37,7 @@ import notificationRoutes from "./routes/nursery/notification.routes";
 
 
 // App (Parent) Routes
+import familyRoutes from "./routes/parent/family.routes";
 import parentAuthRoutes from "./routes/parent/auth.routes";
 import parentDailyReportRoutes from "./routes/parent/parentDailyReport.routes";
 
@@ -83,6 +84,7 @@ app.use("/api/nursery/notifications", notificationRoutes);
 
 
 // 🌟   App (Parent)   🌟
+app.use("/api/parent/mobile", familyRoutes);
 app.use("/api/parents/auth", parentAuthRoutes);
 app.use("/api/parent/daily-reports", parentDailyReportRoutes);
 
